@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  color: #333;
+}
+
+body {
+  background-color: #f9f5ed;
+}
+
+h1 {
+  font-family: "Unica One", sans-serif;
+  font-size: 3rem;
+  color: #0a2463;
+}
+
+h2 {
+  color: #4a90e2;
+  font-weight: normal;
+  font-size: 2rem;
+}
+
+h1,
+h2 {
+  margin: 1rem 0;
+}
+
+header,
+section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+.masonry-gallery {
+  column-count: 3;
+  gap: 2rem;
+}
+
+.masonry-gallery > figure {
+  margin-bottom: 2rem;
+  border-radius: 3px;
+  padding: 1rem;
+  background-color: white;
+  box-shadow: rgba(128, 128, 128, 0.5) 0px 30px 60px -10px;
+}
+
+.masonry-gallery > figure > img {
+  width: 100%;
+  vertical-align: middle;
+  border-radius: 10px;
+}
+
+.masonry-gallery > figure > figcaption {
+  margin-top: 1rem;
+}
+
+footer > p {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 800px) {
+  .masonry-gallery {
+    column-count: 2;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .masonry-gallery > figure > figcaption {
+    font-size: 0.8rem;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .masonry-gallery {
+    column-count: 1;
+  }
+}
